@@ -1,6 +1,6 @@
 # Ticket Center Ai
 
-we have tried n8n but it cant be deployed directly using the same config and tools so now we make our own ai 
+we have tried n8n but it cant be deployed directly using the same config and tools so now we make our own ai .
 
 ## Structer 
 
