@@ -11,5 +11,6 @@ the input will be
     }
 }
 
+the output will be top similar tickets ids
 
 the data in the csv contain 250k row maid by gimini
