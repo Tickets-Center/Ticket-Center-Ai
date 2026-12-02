@@ -2,4 +2,4 @@
 
 this will create a ticket 
 
-with a title and better discribtion base on the report
+with a {title , discribtion,category,priority} base on the report
